@@ -24,3 +24,6 @@ Original source: Cricsheet. Download `deliveries.csv` and put it in the `data` f
 - Mumbai Indians have the most total runs, but Gujarat Titans have the highest average per match.
 
 ![Average runs per match](charts/team_avg_runs.png)
+![Top run scorers](charts/top_batters.png)
+![Top wicket takers](charts/top_bowlers.png)
+![Top six hitters](charts/top_sixes.png)
